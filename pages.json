@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "赛事选酒店",
+        "navigationBarBackgroundColor": "#f1f5f3",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ]
+}
